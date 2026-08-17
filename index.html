@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gym Tracker">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Gym Tracker</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <div class="eyebrow">ENTRENAMIENTO</div>
+        <h1 id="dayTitle">Hoy</h1>
+      </div>
+      <button id="settingsBtn" class="icon-btn" aria-label="Configuración">⚙️</button>
+    </header>
+
+    <section id="dayPicker" class="days"></section>
+    <section id="workout"></section>
+
+    <button id="saveBtn" class="primary">Guardar entrenamiento</button>
+    <div id="message" class="message"></div>
+  </main>
+
+  <dialog id="settings">
+    <div class="modal-head">
+      <h2>Configurar rutina</h2>
+      <button id="closeSettings" class="icon-btn">✕</button>
+    </div>
+    <p class="hint">Podés crear ejercicios para cada día. Los pesos quedan guardados en este iPhone.</p>
+    <div id="routineEditor"></div>
+    <button id="addDayBtn" class="secondary">+ Agregar ejercicio al día seleccionado</button>
+    <button id="resetBtn" class="danger">Restablecer rutina de ejemplo</button>
+  </dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
